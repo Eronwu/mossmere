@@ -1,5 +1,9 @@
 # Mossmere 4.5 · A city on the wind
 
+[**Play Mossmere**](https://emollick.github.io/mossmere/) · [Fly with the sky whales](https://emollick.github.io/mossmere/?saga=clouds) · [Visit the inn](https://emollick.github.io/mossmere/?scene=twilight) · [Explore the Choir of Tides](https://emollick.github.io/mossmere/?scene=choirhall)
+
+[**Game downloads and videos**](https://github.com/emollick/mossmere/releases/tag/v4.5.0) · [Sky whales and interiors · 54s](https://raw.githubusercontent.com/emollick/mossmere/78c7205387037bc0733615479f60dc5b67703e7c/Mossmere-v4.5-sky-and-interiors.mp4) · [Two fates of Willow House · 38s](https://raw.githubusercontent.com/emollick/mossmere/78c7205387037bc0733615479f60dc5b67703e7c/Mossmere-v4.5-gameplay.mp4)
+
 A living miniature rendered in 3D with Three.js. Open the deployed site in a WebGL 2 browser with hardware acceleration enabled. No account or external service is required to play.
 
 | Lara and the flying city | An evening at the Gilded Hare |
