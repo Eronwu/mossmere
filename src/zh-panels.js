@@ -409,7 +409,7 @@ export const ZH_PANELS = {
   'Enter the Choir of Tides': '进入潮汐唱诗班',
   'Meet the four keepers': '认识四位守护人',
   'Construction fund': '建设基金',
-  'the whale nursery': '鲸鱼 nursery',
+  'the whale nursery': '鲸鱼的育儿场',
   'the winter moorings': '冬季泊位',
   'The sky road': '天空之路',
   'Beyond the ridge': '山脊之外',

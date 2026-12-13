@@ -216,7 +216,7 @@ export const ZH_UI = {
   'Patron of the players': '剧团赞助人',
   'Follow the flight': '追随飞行',
   'At work in': '在……工作',
-  'Visit the sleeping loft': '参观 sleeping loft',
+  'Visit the sleeping loft': '参观阁楼卧室',
   'Memories, earnings and life at home': '记忆、收入与居家生活',
   'Latest memory': '最新记忆',
   'Trained as a': '受训成为',
@@ -450,4 +450,9 @@ export const ZH_UI = {
   'moments': '瞬间',
   'Featured': '精选',
   'Play': '播放',
+  'Replay': '回放',
+  'Independent replay': '独立回放',
+  'Repairs': '修缮',
+  'sagas': '传奇',
+  'As your town grows, the lives of neighbours, creatures and adventurers will come together here.': '随着城镇成长，邻居、生物与冒险者的生活会在此汇聚。',
 }

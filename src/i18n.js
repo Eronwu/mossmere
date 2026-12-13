@@ -15,8 +15,9 @@ import { ZH_STORY } from './zh-story.js'
 import { ZH_WORLD } from './zh-world.js'
 import { ZH_PANELS } from './zh-panels.js'
 import { ZH_NAMES } from './zh-names.js'
+import { ZH_EXTRA } from './zh-extra.js'
 
-const ZH = Object.assign({}, ZH_WORLD, ZH_PANELS, ZH_NAMES, ZH_STORY, ZH_UI)
+const ZH = Object.assign({}, ZH_WORLD, ZH_PANELS, ZH_NAMES, ZH_STORY, ZH_UI, ZH_EXTRA)
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 const entries = Object.keys(ZH).filter(k => k && ZH[k]).sort((a, b) => b.length - a.length)
 const pattern = entries.map(esc).join('|')
